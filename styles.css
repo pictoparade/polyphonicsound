@@ -1,6 +1,7 @@
 html{
     background-color: #0C103D;
     color: white;
+    overflow-x: hidden;
 }
 h1{
     width: 100vw;
