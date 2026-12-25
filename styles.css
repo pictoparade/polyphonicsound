@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "body";
 }
 
 html{
@@ -67,29 +68,51 @@ h1{
     align-items: center;
     justify-content: center;
 }
-
+/* 
 .member-left{
     display: flex;
     flex-flow: column nowrap;
     width: 30%;
     align-items: center;
     justify-self: center;
+} */
+
+.member-card{
+    width: 75vw;
+    height: 450px;
+    display: grid;
+  grid-template-areas:
+    "pic bio"
+    "stats empty";
+  grid-template-columns: 3fr 7fr;
+  grid-template-rows: 5fr 1fr;
 }
 .member-bio{
-    width: 70%;
+    width: 100%;
     align-self: center;
+    grid-area: bio;
+    padding-left: 30px;
+    font-size: 1.2rem;
+    min-height: 0; /* Allows item to shrink below its content height */
+    max-height: 95%;
+    overflow-y: auto; /* Enables internal scrolling */
 }
 
 .member-stats{
     font-size: 1.5em;
+    padding: 5px;
+    grid-area: stats;
+    text-align: center;
 }
 
-.member-card{
-    width: 75vw;
-    display: flex;
-    flex-flow: row nowrap;
-    gap: 10px;
-}
+
 .member-card img{
-    width: 90%;
+    width: 100%;
+    grid-area: pic;
+    margin: auto;
+}
+
+@font-face {
+    font-family: "body";
+    src: url('media/fonts/Raleway/static/Raleway-Light.ttf');
 }
