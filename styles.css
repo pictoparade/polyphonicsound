@@ -1,16 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 html{
     background-color: #0C103D;
     color: white;
-    overflow-x: hidden;
 }
 h1{
     width: 100vw;
     display: flex;
     justify-content: center;
     align-self: center;
+    padding: 20px;
 }
 #header-logo{
-    width: 60vw;
+    width: 50vw;
 }
 
 .navbar{
@@ -18,6 +24,7 @@ h1{
     align-items: center;
     justify-content: center;
     gap: 2rem;
+    padding-bottom: 20px;
 }
 .navbar-item {
   position: relative;
@@ -61,9 +68,28 @@ h1{
     justify-content: center;
 }
 
+.member-left{
+    display: flex;
+    flex-flow: column nowrap;
+    width: 30%;
+    align-items: center;
+    justify-self: center;
+}
+.member-bio{
+    width: 70%;
+    align-self: center;
+}
+
+.member-stats{
+    font-size: 1.5em;
+}
+
 .member-card{
-    width: 22vw;
+    width: 75vw;
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 10px;
 }
 .member-card img{
-    width: 100%;
+    width: 90%;
 }
