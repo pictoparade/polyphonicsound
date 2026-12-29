@@ -6,7 +6,8 @@
 }
 
 html{
-    background-color: #0C103D;
+    /* background-color: #0C103D; */
+    background-color: #090d23;
     color: white;
 }
 h1{
@@ -32,6 +33,13 @@ h1{
   display: inline-block;
   text-decoration: none;
   color: #ffffff;
+}
+.navbar-item a, .navbar-item a:visited{
+    color: white;
+    text-decoration: none;
+}
+footer .navbar{
+    background-color: #ffffff77;
 }
 
 .navbar-item::after {
@@ -65,7 +73,7 @@ h1{
 .member-group{
     display: flex;
     flex-flow: row wrap;
-    gap: 20px;
+    gap: 3vw;
     align-items: center;
     justify-content: center;
 }
@@ -74,14 +82,75 @@ h1{
     width: 22vw;
     text-align: center;
 }
+
 .member-card img{
     width: 100%;
-
+    cursor: pointer;
 }
-.member-bio{
-    display: none;
+/* Modal Backdrop */
+.modal {
+  display: none; 
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
 }
 
+/* Show modal when active class is added */
+.modal.active {
+  display: flex;
+}
+
+/* Modal Box */
+.modal-content {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 10px;
+  max-width: 40vw;
+  width: 90%;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  color: #090d23;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #555;
+}
+
+@media only screen and (max-width: 480px) {
+
+    .member-group{
+    gap: 5vw;
+}
+
+    .member-card{
+    width: 35vw;
+    text-align: center;
+    font-size: 0.55rem;
+}
+.modal-content {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 10px;
+  max-width: 90vw;
+  width: 90%;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  color: #090d23;
+}
+.modal {
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 100px;
+}
+}
 
 @font-face {
     font-family: "body";
