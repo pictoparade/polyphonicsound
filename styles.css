@@ -43,7 +43,7 @@ footer .navbar{
     padding: 20px;
 }
 .navbar .social-icon a img{
-    height: 2vw;
+    height: 5vh;
 }
 
 .navbar-item::after {
