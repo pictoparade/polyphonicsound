@@ -181,6 +181,24 @@ footer .navbar{
   align-items: flex-start;
   padding-top: 70px;
 }
+.home-row{
+    display: flex;
+    flex-flow: column nowrap;
+    width: 85vw;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+}
+.content-image{
+    width: 60%;
+    margin: 20px;
+}
+.content-text{
+    width: 90%;
+    padding: 20px;
+    font-size: 1.1rem;
+    line-height: 1.4rem;
+}
 }
 
 @font-face {
