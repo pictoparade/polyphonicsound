@@ -40,6 +40,10 @@ h1{
 }
 footer .navbar{
     background-color: #ffffff00;
+    padding: 20px;
+}
+footer .navbar a img{
+    height: 2vw;
 }
 
 .navbar-item::after {
