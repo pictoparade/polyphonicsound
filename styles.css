@@ -42,7 +42,7 @@ footer .navbar{
     background-color: #ffffff00;
     padding: 20px;
 }
-footer .navbar a img{
+.navbar .social-icon img{
     height: 2vw;
 }
 
